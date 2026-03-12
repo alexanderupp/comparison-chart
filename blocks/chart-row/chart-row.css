@@ -1,0 +1,203 @@
+/**
+ * Editor only styles
+ */
+.wp-block-clever-trial-comparison-chart-row:not(:first-child) {
+	margin-top:1em;
+}
+
+/**
+ * Block styles
+ */
+.comparison-chart__row {
+	border:1px solid #bebedb;
+	border-radius:5px;
+	/*box-shadow:0px 5px 10px 5px rgba(0,0,0,0.15);*/
+	display:grid;
+	grid-template-areas:"A B C D";
+	grid-template-columns:repeat(4, 25%);
+	overflow:hidden;
+}
+
+.comparison-chart__row * {
+	box-sizing:border-box;
+}
+
+.comparison-chart__row-cta {
+	flex-direction:column;
+	grid-area:D;
+}
+
+.comparison-chart__row-cta .request-viewmore_list {
+	display:none;
+	list-style-type:none;
+	margin:1em 0px 0px 0px;
+	padding:0px;
+}
+
+.comparison-chart__row-cta .request-viewmore_list.show {
+	display:block;
+}
+
+.comparison-chart__row-field {
+	align-items:center;
+	display:flex;
+	justify-content:center;
+	padding:1.5em;
+}
+
+.comparison-chart__row-field:not(:first-child) {
+		background-color:#F2F2F2;
+	}
+
+.comparison-chart__row-name {
+	align-items:flex-start;
+	flex-direction:column;
+	grid-area:A;
+}
+
+.comparison-chart__row-name > h4 {
+	margin:0px !important;
+}
+
+.comparison-chart__row-name > p {
+	margin-bottom:0px;
+}
+
+.comparison-chart__row-name__logo {
+	display:block;
+	max-height:70px;
+	max-width:100%;
+}
+
+.comparison-chart__row-price {
+	/*align-items:flex-start;*/
+	flex-direction:column;
+	grid-area:B;
+}
+
+.comparison-chart__row-price > p {
+	margin:0px;
+}
+
+.comparison-chart__row-price .price-value {
+	font-weight:bold;
+	font-size:1.5em;
+}
+
+.comparison-chart__row-reviews {
+	align-items:center;
+	/*grid-template-areas:"a a" "b c";*/
+	gap:1.5em;
+	grid-area:C;
+}
+
+.comparison-chart__row-reviews > p {
+	margin:0px;
+}
+
+.comparison-chart__row-reviews .reviews-ratings {
+	/* align-self:self-start; */
+	font-size:1.5em;
+	font-weight:bold;
+	position:relative;
+	text-align:center;
+}
+
+.comparison-chart__row-reviews .reviews-ratings__sub {
+	color:#686767;
+	display:block;
+	font-size:0.75rem;
+	line-height:0.75rem;
+}
+
+.comparison-chart__row-reviews .reviews-title {
+	align-self:self-end;
+	grid-area:a;
+	margin-bottom:0.5em;
+	text-align:center;
+}
+
+.comparison-chart__row-reviews .reviews-total {
+	/* align-self:self-start; */
+	font-size:1.5em;
+	font-weight:bold;
+	text-align:center;
+}
+
+@media screen and (min-width:1025px) {
+	.comparison-chart__row-reviews .reviews-ratings::after {
+		border-left:1px solid #686767;
+		content:"";
+		display:block;
+		height:1.5em;
+		position:absolute;
+		right:-0.65em;
+		top:50%;
+		transform:translateY(-50%) rotate(20deg);
+	}
+}
+
+/** MIN WIDTH BREAKPOINTS **/
+
+@media screen and (max-width:1200px) {
+	.comparison-chart__row-cta .request-cta {
+		padding:0.5em 1.5em;
+	}
+}
+
+@media screen and (min-width:769px) {
+	.comparison-chart__row-name {
+		border-right:1px solid #bebded;
+	}
+}
+
+@media screen and (min-width:641px) {
+	.comparison-chart__row-cta .request-viewmore_list {
+		font-size:0.8em;
+	}
+}
+
+/** MAX WIDTH BREAKPOINTS **/
+
+@media screen and (max-width:1024px) {
+	.comparison-chart__row-reviews {
+		flex-direction:column;
+		gap:0.5rem;
+	}
+
+	.comparison-chart__row-reviews .reviews-total {
+		border-top:1px solid #bebded;
+	}
+}
+
+@media screen and (max-width:900px) {
+	.comparison-chart__row-name__logo {
+		max-height:50px;
+	}
+}
+
+@media screen and (max-width:768px) {
+	.comparison-chart__row {
+		grid-template-areas:"A A A" "B C D";
+		grid-template-columns:unset;
+	}
+
+	.comparison-chart__row-name {
+		border-bottom:1px solid #bebded;
+	}
+
+	.comparison-chart__row-price, .comparison-chart__row-price:not(:nth-child(3)) {
+		border-left:0px;
+	}
+}
+
+@media screen and (max-width:640px) {
+	.comparison-chart__row {
+		/* grid-template-areas:"A A" "B B" "C D"; */
+		grid-template-areas:"A" "B" "C" "D";
+	}
+
+	.comparison-chart__row-name, .comparison-chart__row-price {
+		align-items:center;
+	}
+}

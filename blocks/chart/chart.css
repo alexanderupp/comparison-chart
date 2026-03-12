@@ -1,0 +1,141 @@
+/**
+ * Editor only styles
+ */
+.block-editor-block-list__block.wp-block-clever-trial-comparison-chart {
+	max-width:1128px !important
+}
+
+/**
+ * Block styles
+ */
+.comparison-chart {
+	margin:2em auto;
+	max-width:var(--wp--style--global--wide-size) !important; /* I don't like !important but the default theme was overriding this */
+}
+
+.comparison-chart .primary-btn {
+	background-color:#0ec18f;
+	border:0px;
+	border-radius:0.25em;
+	color:#FFFFFF;
+	cursor:pointer;
+	display:block;
+	font-family:inherit;
+	font-weight:bold;
+	padding:1em 3em;
+	text-transform:uppercase;
+	transition:background-color 0.2s ease;
+}
+
+.comparison-chart .primary-btn:hover {
+	background-color:#3acea5;
+}
+
+.comparison-chart .secondary-btn {
+	background-color:transparent;
+	border:0px;
+	color:#686767;
+	display:inline-block;
+	font-family:inherit;
+	margin-top:1em;
+	text-decoration:underline;
+}
+
+.comparison-chart .secondary-btn:hover {
+	color:var(--wp--preset--color--contrast);
+	cursor:pointer;
+}
+
+.comparison-chart__form {
+	align-items:center;
+	background-color:rgba(255, 255, 255, 0.75);
+	bottom:0px;
+	display:none;
+	justify-content:center;
+	left:0px;
+	padding:2em;
+	position:fixed;
+	right:0px;
+	top:0px;
+	z-index:99;
+}
+
+.comparison-chart__form form {
+	background-color:#FFFFFF;
+	border:1px solid #bebedb;
+	border-radius:5px;
+	padding:2em;
+	max-width:500px;
+	width:100%;
+}
+
+.comparison-chart__form form .btn--form-close {
+	background:transparent;
+	border:0px;
+	cursor:pointer;
+	display:inline-block;
+	text-decoration:underline;
+}
+
+.comparison-chart__form form .btn--form-close:hover {
+	color:#0ec18f;
+}
+
+.comparison-chart__form .form-rows {
+	display:grid;
+	grid-template-areas:"A B" "C C";
+	grid-template-columns:1fr 1fr;
+	gap:1em;
+}
+
+/* .comparison-chart__form .form-row:not(:last-child) {
+	margin-bottom:1em;
+} */
+
+.comparison-chart__form .form-row input[type="email"], .comparison-chart__form .form-row input[type="text"] {
+	box-sizing:border-box;
+	display:block;
+	font-family:inherit;
+	margin-top:0.5em;
+	padding:0.5em;
+	width:100%;
+}
+
+.comparison-chart__form .form-row.form-row__buttons {
+	align-items:center;
+	display:flex;
+	gap:2em;
+	grid-area:C;
+	justify-content:center;
+}
+
+.comparison-chart__form .form-row.form-row__email {
+	grid-area:B;
+}
+
+.comparison-chart__form .form-row.form-row__name {
+	grid-area:A;
+}
+
+.comparison-chart__rows {
+	display:flex;
+	flex-direction:column;
+	gap:1em;
+}
+
+.comparison-chart__sort {
+	margin:0px 0px 1em 0px;
+}
+
+@media screen and (max-width:900px) {
+	.comparison-chart {
+		font-size:0.85rem;
+	}
+}
+
+@media screen and (max-width:500px) {
+	.comparison-chart__form .form-rows {
+		grid-template-areas:"A" "B" "C";
+		grid-template-columns:1fr;
+	}
+}

@@ -1,0 +1,21 @@
+{
+	"name": "clever-trial/comparison-chart-row",
+	"title": "Comparison Chart Row",
+	"category": "widgets",
+	"description": "Clever Trial Assessment - Displays a list of Brokerages with various stats",
+	"icon": "editor-kitchensink",
+	"parent": [ "clever-trial/comparison-chart" ],
+	"style": [ "file:./chart-row.css" ],
+	"acf": {
+		"mode": "auto",
+		"renderCallback": "CleverTrial\\Chart::renderChartRow"
+	},
+	"supports": {
+		"html": false,
+		"color": {
+			"background": true,
+			"text": true
+		},
+		"jsx": true
+	}
+}
