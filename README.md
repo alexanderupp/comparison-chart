@@ -6,7 +6,7 @@ A small WordPress plugin built for a coding trial assessment to utilize Advanced
 
 First: Zip and upload the directory contents as a new WordPress plugin.
 
-Second: You will need to install and active Advanced Custom Fields first. Then import the fields into ACF using the `acf-field-data.json` file.
+Second: You will need to install and active Advanced Custom Fields. Then import the fields into ACF using the `acf-field-data.json` file.
 
 ## Usage
 
